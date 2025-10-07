@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function rataRata(data) {
+            let total = 0;
+            for (let i = 0; i < data.length; i++) {
+                total += data[i];
+            }
+            return total / data.length;
+        }
+
+        function urutkan(data) {
+            let hasil = [...data]; // ... untuk mengurutkan angka dari yg terkecil sampai yg terbesar
+            hasil.sort(function (a, b) { return a - b; });
+            return hasil;
+        }
+
+        function angkaTerbesar(data) {
+            let max = data[0]; // max untuk menentukan bilangan / angka terbesar
+            for (let i = 1; i < data.length; i++) {
+                if (data[i] > max) {
+                    max = data[i];
+                }
+            }
+            return max;
+        }
+
+        function fibonacci(n) {
+            let hasil = "";
+            let a = 0, b = 1;
+            for (let i = 1; i <= n; i++) {
+                hasil += a;
+                if (i < n) hasil += ", ";
+                let next = a + b;
+                a = b;
+                b = next;
+            }
+            return hasil;
+        }
+
+        function menu() {
+            var pilihan;
+            do {
+                pilihan = prompt("Menu: 1. Hitung Rata-Rata 2. Urutkan Angka 3. Cari Angka Terbesar 4. Deret Fibonacci 5. Exit. Masukkan pilihan:");
+
+                if (pilihan == "1") {
+                    let n = Number(prompt("Banyaknya data:"));
+                    let data = [];
+                    for (let i = 1; i <= n; i++) {
+                        data.push(Number(prompt("Masukkan nilai ke-" + i + ":")));
+                    }
+                    alert("Data: " + data.join(", ") + "\nRata-rata = " + rataRata(data));
+
+                } else if (pilihan == "2") {
+                    let n = Number(prompt("Banyaknya data:"));
+                    let data = [];
+                    for (let i = 1; i <= n; i++) {
+                        data.push(Number(prompt("Masukkan nilai ke-" + i + ":")));
+                    }
+                    alert("Data awal: " + data.join(", ") + "\nData terurut: " + urutkan(data).join(", "));
+
+                } else if (pilihan == "3") {
+                    let n = Number(prompt("Banyaknya data:"));
+                    let data = [];
+                    for (let i = 1; i <= n; i++) {
+                        data.push(Number(prompt("Masukkan nilai ke-" + i + ":")));
+                    }
+                    alert("Data: " + data.join(", ") + "\nNilai terbesar = " + angkaTerbesar(data));
+
+                } else if (pilihan == "4") {
+                    let n = Number(prompt("Masukkan jumlah suku Fibonacci:"));
+                    alert("Deret Fibonacci:\n" + fibonacci(n));
+                }
+
+            } while (pilihan != "5");
+
+            alert("Program selesai.");
+        }
+
+        menu();
+
+    </script>
+</body>
+
+</html>

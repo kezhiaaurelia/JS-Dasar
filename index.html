@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        // isNaN = true
+        // NaN = NaN
+
+        // let nama = " kejiaa";
+        // let sapa = "haii"; // `halo, nama saya $(nama)`
+        // console.info(sapa + nama);
+
+        // const namaDepan = "kezhia";
+        // const namaTengah = "aurelia";
+        // const namaBelakang = "andini";
+        // let umur = "16"
+        // const sapa = `halo, nama lengkap saya ${namaDepan} ${namaTengah} ${namaBelakang}, saya berumur ${umur} tahun`;
+        // console.info(sapa);
+
+        // const nilai1 = parseInt("1.9"); //parseInt mengubah int menjadi string
+        // const nilai2 = 1;
+        // const total = nilai1 
+        // document.writeln(total);
+
+        // console.info("saya sedang belajar");
+        // console.log("saya sedang berada di kelas");
+        // console.warn("ini warning");
+        // console.error("ini error");
+
+        // document.writeln(`<p> ${parseInt("1.9")} </p>`);
+        // document.writeln(`<p> ${parseFloat("1.9")} </p>`);
+        // document.writeln(`<p> ${Number("1.9")} </p>`);
+
+        // const total = nilai1.toString() + nilai2.toString();
+        // document.writeln(`<p> ${total} </p>`);
+
+
+        // document.writeln(`<p>${parseInt("text")}</p>`); //NaN
+        // document.writeln(`<p>${isNaN("1.9text")}</p>`); //membacanya dari kiri ke kanan (1.9)
+        // document.writeln(`<p>${Number("1×")}</p>`); //NaN
+        // document.writeln(`<p>${Number("10hehe")}</p>`); //NaN
+        // document.writeln(`<p>${Number("text")}</p>`); //NaN
+        // alert("hei");
+
+        // let umur = prompt("berapa umur kamu?", 16);
+        // console.info(umur);
+
+        // let tanya = confirm("intan suka erwin?");
+        // confirm.info(tanya);
+
+        //  let nama = prompt("siapa nama kamu?");
+        //  document.writeln(nama);
+
+        //  let a = 1
+        //  let b = 6
+        //  let c = 10
+        //  document.writeln(a - b * c);
+
+        // IF ELSE //
+        // let tahun = prompt('sekarang tahun berapa yaaa?', '');
+        // // if (tahun = 2025) alert('kamu benar!');
+        // // jika ada lebih dari satu pernyataan dalam suatu kondisional blok kode, maka harus membungkus kode di dalam kurung kurawal {}
+
+        // if (tahun == 2025) {
+        //     alert('kamu benar');
+        // } else {
+        //     alert('jawaban kamu kurang tepat');
+        // }
+
+        // ELSE IF //
+        // let tahun = prompt('sekarang tahun berapa yaaa?');
+
+        // if (tahun == 2025) {
+        //     alert('kamu benar');
+        // } else if (tahun > 2025) {
+        //     alert('kamu datang dari masa depan?')
+        // } else if (tahun < 2025) {
+        //     alert('kamu datang dari masa lalu?');
+        // } else {
+        //     alert('jawaban kamu kurang tepat')
+        // }
+
+        // LATIHANNNN
+        let no_hari = parseInt(prompt("masukkan angka untuk mengetahui hari (1-7):"));
+        let hari = ["minggu", "senin", "selasa", "rabu", "kamis", "jumat", "sabtu"];
+        if (no_hari >= 1 && no_hari <=7) {
+            alert("hari ke-" + no_hari + " adalah " + hari[no_hari - 1]);
+        } else {
+            alert("nomor hari tidak valid (1-7)");
+        }
+        
+
+    </script>
+</body>
+</html>

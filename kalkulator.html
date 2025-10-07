@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    function inputAngka(pesan) {
+      return Number(prompt(pesan));
+    }
+    function tambah(a, b) {
+      return a + b;
+    }
+    function kurang(a, b) {
+      return a - b;
+    }
+    function kali(a, b) {
+      return a * b;
+    }
+    function bagi(a, b) {
+      return a / b;
+    }
+    function menu() {
+        let pilihan;
+        do {
+            pilihan = prompt(
+                "1 = Penjumlahan\n2 = Pengurangan\n3 = Perkalian\n4 = Pembagian\n5 = Exit\n\nMasukkan pilihan:"
+            );
+
+            if (pilihan >= "1" && pilihan <= "4") {
+                let a = inputAngka("masukkan angka pertama:");
+                let b = inputAngka("masukkan angka kedua:");
+                let hasil;
+
+                if (pilihan == "1") {
+                    hasil = tambah(a, b);
+                } else if (pilihan == "2") {
+                    hasil = kurang(a, b);
+                } else if (pilihan == "3") {
+                    hasil = kali(a, b);
+                } else if (pilihan == "4") {
+                    hasil = bagi(a, b);
+                }
+
+                alert("Hasilnya = " + hasil);
+            }
+        } while (pilihan != "5");
+
+        alert("Program selesai.");
+    }
+    menu();
+  </script>
+</body>
+
+</html>
